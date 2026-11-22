@@ -611,7 +611,7 @@ a:focus-visible{outline:2px solid var(--boost);outline-offset:4px}
     [[0,'0'],[10,'10'],[50,'50'],[100,'100'],[200,'200 ms']].forEach(function(m){ var x=xAt(m[0])*CW;
       cx.strokeStyle='rgba(60,66,72,.07)'; cx.beginPath(); cx.moveTo(x,0); cx.lineTo(x,CH); cx.stroke(); cx.fillText(m[1],x,CH-10); });
     cx.font='10px '+MONO; cx.fillStyle='rgba(135,142,150,.95)';
-    cx.textAlign='left'; cx.fillText('COMP MIRROR · DOWNSTREAM',14,22); cx.textAlign='right'; cx.fillText('last 16 hits',CW-14,22);
+    cx.textAlign='left'; cx.fillText('COMP MIRROR · DOWNSTREAM',14,22); cx.textAlign='right'; cx.fillText('last 8 hits',CW-14,22);
     // the gain reduction: its fill, its line, and a tag at its deepest point
     cx.beginPath(); cx.moveTo(0,y0); pts.forEach(function(p){ cx.lineTo(p[0],p[1]); }); cx.lineTo(CW,y0); cx.closePath();
     cx.fillStyle='rgba('+CUT+',.2)'; cx.fill();
