@@ -97,7 +97,10 @@ html.is-free .price .paid{display:none}
 
 /* panels that hang from the menu bar or the notch start at the top edge */
 .stage.hang{align-items:flex-start;padding-top:0}
-.lufsbar-pro .stage img{width:96%}
+.lufsbar-pro .stage{flex-direction:column;align-items:center;padding-bottom:3%}
+.lufsbar-pro .stage img{width:84%;flex:none}
+/* the same panel on a Mac without a notch floats free, so it sits in the space below */
+.lufsbar-pro .stage img.float{margin:auto 0}
 .capsrec .stage{padding:4% 6%}
 .lufsbar .stage{padding-bottom:4%}
 
@@ -128,7 +131,8 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
   .cards{grid-template-columns:1fr}
   .head{padding-top:48px}
   h2{margin-top:56px}
-  .lufsbar-pro .stage{aspect-ratio:auto;padding-bottom:12%}
+  .lufsbar-pro .stage{aspect-ratio:auto;padding-bottom:8%}
+  .lufsbar-pro .stage img.float{margin-top:7%}
 }
 @media(max-width:600px){
   .top .inner{padding:12px 16px}
@@ -200,7 +204,7 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
     </div>
   </a>
   <a class="card paid-app lufsbar-pro" href="https://tokyomeltdown.github.io/lufsbar-pro/">
-    <div class="stage hang"><img src="img/lufsbar-pro.png" loading="lazy" width="996" height="432" decoding="async" alt="The LUFSBar Pro panel open under the notch: M −16.7, S −16.6 and I −17.3 LUFS, True Peak −6.3 dBTP, and the loudness targets"></div>
+    <div class="stage hang"><img src="img/lufsbar-pro.png" loading="lazy" width="996" height="432" decoding="async" alt="The LUFSBar Pro panel open under the notch: M −16.7, S −16.6 and I −17.3 LUFS, True Peak −6.3 dBTP, and the loudness targets"><img class="float" src="img/lufsbar-pro-vu.png" loading="lazy" width="996" height="432" decoding="async" alt="The same panel on a Mac without a notch, a floating window showing the VU meters: both needles just below 0 VU"></div>
     <div class="cap">
       <h3>LUFSBar Pro</h3>
       <p>Your Mac's audio in LUFS and VU, by the notch or in the menu bar.</p>
