@@ -43,6 +43,9 @@
   .free{background:#eef0f2}
   .free img{filter:drop-shadow(0 0 .5px rgba(0,0,0,.28)) drop-shadow(0 8px 16px rgba(0,0,0,.16))}
   .hang{align-items:flex-start;padding-top:0}
+  .lbp{flex-direction:column;align-items:center}
+  .lbp img{flex:none}
+  .lbp img.float{margin:auto 0}
 </style>
 </head>
 <body>
@@ -64,8 +67,8 @@
   </div>
   <div class="row b">
   <div class="t paid"><img src="../img/capsrec.png" alt=""></div>
-  <div class="t paid hang wide"><img src="../img/lufsbar-pro.png" alt=""></div>
-  <div class="t free hang"><img src="../img/lufsbar.png" alt=""></div>
+  <div class="t paid hang wide lbp"><img src="../img/lufsbar-pro.png" alt=""><img class="float" src="../img/lufsbar-pro-vu.png" alt=""></div>
+  <div class="t free"><img src="../img/lufsbar.png" alt=""></div>
   <div class="t free"><img src="../img/vox-normalizer.png" alt=""></div>
   </div>
 </div>
