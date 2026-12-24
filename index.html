@@ -29,15 +29,13 @@
    window on that page's colours. Plug-ins sit on the plug-ins' light grey,
    the paid apps on black, the free apps on white. */
 :root{
-  --bg:#eceef0; --ink:#1b1f23; --sub:#4f565e; --muted:#666d75; --line:rgba(60,66,72,.16); --grid:rgba(60,66,72,.05);
+  --bg:#eceef0; --ink:#1b1f23; --sub:#4f565e; --muted:#666d75; --line:rgba(60,66,72,.16);
   --mono:ui-monospace,"SF Mono",SFMono-Regular,Menlo,monospace;
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;background:var(--bg)}
 body{background:var(--bg);color:var(--ink);line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased;overflow-x:hidden;
-  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue",sans-serif;
-  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
-  background-size:48px 48px;background-position:-1px -1px}
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue",sans-serif}
 a{color:inherit;text-decoration:none}
 [id]{scroll-margin-top:72px}
 .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
